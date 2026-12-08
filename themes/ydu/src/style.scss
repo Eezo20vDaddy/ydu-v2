@@ -62,6 +62,19 @@ h1, h2, h3 { font-family: var(--font-head); line-height: 1.15; font-weight: 600;
 }
 
 .container { width: 100%; max-width: 1320px; margin: 0 auto; padding: 0 16px; }
+.page-wrap { padding-top: 28px; padding-bottom: 48px; }
+.entry-title { font-size: clamp(22px, 3vw, 32px); margin: 0 0 16px; }
+.tml {
+	max-width: 28rem;
+	margin-left: auto;
+	margin-right: auto;
+}
+.tml .tml-links,
+.tml .tml-links li {
+	list-style: none;
+	margin: 12px 0 0;
+	padding: 0;
+}
 @media (min-width:768px) { .container { padding: 0 24px; } }
 
 .visually-hidden, .screen-reader-text {
