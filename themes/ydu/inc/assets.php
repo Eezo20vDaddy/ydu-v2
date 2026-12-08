@@ -30,7 +30,7 @@ function ydu_enqueue_assets(): void {
 			'ydu-style',
 			YDU_URI . '/build/style-index.css',
 			array( 'ydu-fonts' ),
-			$asset['version']
+			(string) filemtime( YDU_DIR . '/build/style-index.css' )
 		);
 	}
 

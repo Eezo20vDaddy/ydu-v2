@@ -8,7 +8,9 @@
 defined( 'ABSPATH' ) || exit;
 
 get_header();
-
+?>
+<div class="container page-wrap">
+<?php
 if ( have_posts() ) {
 	while ( have_posts() ) {
 		the_post();
@@ -24,5 +26,8 @@ if ( have_posts() ) {
 	<p><?php esc_html_e( 'Nothing found.', 'ydu' ); ?></p>
 	<?php
 }
+?>
+</div>
+<?php
 
 get_footer();
